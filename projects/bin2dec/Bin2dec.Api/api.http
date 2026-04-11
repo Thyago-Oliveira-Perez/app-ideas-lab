@@ -1,0 +1,9 @@
+@api_HostAddress = http://localhost:5197
+
+POST {{api_HostAddress}}/bin2dec/convert/
+Content-Type: application/json
+
+{
+  "Value": "11001"
+}
+###
